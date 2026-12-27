@@ -1,0 +1,8 @@
+{
+  "car": "ks_corvette_c7r",
+  "track": "spa",
+  "max_rpm": 6500,
+  "max_power_w": 323091.125,
+  "max_torque_nm": 586.0,
+  "max_fuel_l": 110.0
+}
